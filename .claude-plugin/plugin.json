@@ -1,0 +1,13 @@
+{
+  "name": "finish-line",
+  "displayName": "Finish Line",
+  "description": "Turn a vague idea into a finished project. Finish Line asks a few questions at a time, shows you pictures to choose from, and checks each part with you before it builds.",
+  "author": {
+    "name": "KyleBuildsAI",
+    "url": "https://github.com/KyleBuildsAI"
+  },
+  "homepage": "https://github.com/KyleBuildsAI/finish-line",
+  "repository": "https://github.com/KyleBuildsAI/finish-line",
+  "license": "MIT",
+  "keywords": ["planning", "projects", "prototyping", "concepts", "questions"]
+}

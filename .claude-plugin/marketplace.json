@@ -1,0 +1,14 @@
+{
+  "name": "kylebuildsai",
+  "description": "Plugins by KyleBuildsAI",
+  "owner": {
+    "name": "KyleBuildsAI"
+  },
+  "plugins": [
+    {
+      "name": "finish-line",
+      "source": "./",
+      "description": "Turn a vague idea into a finished project, one chapter at a time."
+    }
+  ]
+}
