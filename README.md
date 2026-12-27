@@ -66,6 +66,10 @@ Start a chat or open your project folder, and say "finish line" with your idea. 
 4. **Tools.** Before a piece gets finished, it compares the best tools for the job, instead of using the one it knows best.
 5. **Finish and check.** Nothing gets polished before you say yes. A helper that did not build it then tests it.
 
+Before it builds something, it quotes the words you asked for it with. If it can't, it asks you.
+
+It is one short page and keeps one page of notes, so your AI stays sharp in long sessions.
+
 It never tells you which look to pick, because taste is yours.
 
 ## Updates
@@ -79,7 +83,7 @@ Your own list of favorite tools lives in `finish-line-toolbox.md` in your home f
 
 ## What it does on your computer
 
-This is a page of instructions that your AI reads. There is no code in it and no tracking, and nothing is sent to me. In a project folder, it has your AI write a plan (`PLAN.md`), short notes for the AI (`AGENTS.md` and `CLAUDE.md`) and a checker file for Claude Code or Codex. It also has your AI search the web for current tools.
+This is a page of instructions that your AI reads. There is no code in it and no tracking, and nothing is sent to me. In a project folder, it has your AI keep a one-page plan (`PLAN.md`) and a few rules (`AGENTS.md` and `CLAUDE.md`). If your notes have grown too long, it moves the old ones into an `archive` folder. It also has your AI search the web for current tools.
 
 ## Ideas and problems
 
