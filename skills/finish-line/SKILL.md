@@ -22,9 +22,13 @@ If you cannot quote them, you are guessing, so ask. This covers new parts, looks
 > 2. What happens when you hit another car? *Bounce off, spin it out, or wreck it*
 > 3. How do you get a better one? *Win races, find parts, or buy it*
 
-**3. Rough first, and soon.** One piece at a time, in the real tool, shown within 15 minutes. No polish before a yes.
+**3. Rough first, and soon.** On a new idea, the first card goes out within 3 minutes. Notes, setup and research come after it, and its pictures are quick sketches that you make in one go. A piece to try comes within 15 minutes, one at a time, in the real tool. No polish before a yes.
 
 ## One round
+
+A small, clear order needs no round. When their words already say what to change and which way, such as "make the title bigger", do exactly that, look at it once, and answer with one picture and one line. No card, no other versions, no notes. They will tell you if it is not right yet.
+
+Everything else goes like this:
 
 1. **Ask** what is still open about this piece.
 2. **Build the roughest version they can judge,** in the real tool: the object in the game engine, the live screen in a browser, one real run of the automation. Use simple shapes and parts you already have. If it will take longer than 15 minutes, say so before you start, and never go past 30 without showing something.
@@ -79,7 +83,7 @@ Now: what is next, and what waits for the user
 Decided for you: only after automating, until the user has seen it
 ```
 
-`AGENTS.md` stays loaded even after a chat is summarized, so the rules go there too. Add these lines, make `CLAUDE.md` the one line `@AGENTS.md`, and take out older Finish Line rules. If another rule there makes you read or log a lot, ask the user whether it can go.
+`AGENTS.md` stays loaded even after a chat is summarized, so the rules go there too, once the user has something to look at. Add these lines, make `CLAUDE.md` the one line `@AGENTS.md`, and take out older Finish Line rules. If another rule there makes you read or log a lot, ask the user whether it can go.
 
 ```markdown
 - Finish Line: before you make or change anything the user would notice, quote their words that asked for it. No quote, ask first.

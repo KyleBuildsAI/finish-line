@@ -6,11 +6,11 @@
 
 Finish Line is a skill for Claude and Codex. It asks a few questions at a time, shows you pictures to choose from, and checks each part with you before it builds anything. It works for business systems, AI agents, apps, automations, documents and more.
 
-> **AI refund agent, chapter 2 of 6: the limits**
+> **AI assistant for a team, chapter 2 of 6: the first job**
 >
-> 1. When can it refund a customer on its own? *[pictures: small amounts, trusted buyers, never alone]*
-> 2. What happens when it isn't sure? *Ask a person, hold the refund, or turn it down*
-> 3. What do you want to see every morning? *[pictures: open cases, money refunded, mistakes caught]*
+> 1. What should it do first? *[pictures: sort the inbox, write replies, book meetings]*
+> 2. When should it ask a person? *Every time, when it's about money, or when it isn't sure*
+> 3. What do you want to see every morning? *[pictures: what it did, what needs you, what it wasn't sure about]*
 
 ## Install
 
@@ -54,14 +54,14 @@ npx skills add KyleBuildsAI/finish-line -g
 
 Start a chat or open your project folder, and say "finish line" with your idea. In Codex, those two words matter, because it picks skills by name.
 
-- "Finish line: we need to handle customer refunds better."
+- "Finish line: our team is buried in email."
 - "Finish line: is this project still on track?"
 - "Finish line: automate the rest." It makes the choices that are left while you sleep. It still waits for you before it spends money, publishes, or deletes something for good.
 
 ## How it works
 
 1. **Chapters.** It splits the project into topics and goes through them with you, 3 questions at a time.
-2. **Quick prototypes.** It builds one rough piece at a time in the real tool and aims to show it within 15 minutes. You keep it, change it or drop it.
+2. **Quick prototypes.** It builds one rough piece at a time in the real tool and aims to show it within 15 minutes. You keep it, change it or drop it. Small, clear changes happen right away.
 3. **Concepts.** When the look is the open question, you pick from three pictures. Then it moves into the real tool.
 4. **Tools.** Before a piece gets finished, it compares the best tools for the job, instead of using the one it knows best.
 5. **Finish and check.** Nothing gets polished before you say yes. A helper that did not build it then tests it.
